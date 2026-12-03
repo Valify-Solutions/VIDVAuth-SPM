@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VIDVAuth",
-            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVAuth.4.4.0.spm.zip",
-            checksum: "d10d9b4eebd8c8dc3cf3ac5f15b674b6224b224660ed582e02b2c297073b2ef9"
+            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVAuth.4.3.1.spm.zip",
+            checksum: "b6731d1e29d2fb6609af886229f0af272f0e1bdd94e0558bf54f532d036d46ea"
         ),
         .target(
             name: "VIDVAuthDependencies",
