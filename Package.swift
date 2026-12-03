@@ -13,13 +13,13 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/Valify-Solutions/ios-VIDVOrchestrator-SPM.git", .exact("1.2.1")),
+        .package(url: "https://github.com/Valify-Solutions/ios-VIDVOrchestrator-SPM.git", .exact("1.2.2")),
     ],
     targets: [
         .binaryTarget(
             name: "VIDVAuth",
-            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVAuth.4.3.0.spm.zip",
-            checksum: "c3eb7864944649963af0392730ec66c3b7200e208d29f0e157745166c305ff1b"
+            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVAuth.4.4.0.spm.zip",
+            checksum: "d10d9b4eebd8c8dc3cf3ac5f15b674b6224b224660ed582e02b2c297073b2ef9"
         ),
         .target(
             name: "VIDVAuthDependencies",
